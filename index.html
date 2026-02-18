@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Velora Premium Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">VELORA</div>
+
+    <div class="nav-center">
+        <input type="text" id="searchInput" placeholder="Search products...">
+        <select id="categoryFilter">
+            <option value="all">All</option>
+            <option value="fashion">Fashion</option>
+            <option value="electronics">Electronics</option>
+            <option value="beauty">Beauty</option>
+        </select>
+        <select id="sortFilter">
+            <option value="default">Sort</option>
+            <option value="low">Price Low → High</option>
+            <option value="high">Price High → Low</option>
+        </select>
+    </div>
+
+    <div class="nav-icons">
+        <div onclick="toggleWishlist()">❤️ <span id="wishCount">0</span></div>
+        <div onclick="toggleCart()">🛒 <span id="cartCount">0</span></div>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Curated Luxury for Modern Living</h1>
+        <p>Minimal. Elegant. Premium essentials.</p>
+        <button onclick="scrollToProducts()">Shop Collection</button>
+    </div>
+</section>
+
+<section class="products" id="productList"></section>
+
+<!-- CART -->
+<div class="drawer" id="cartDrawer">
+    <div class="drawer-header">
+        <h2>Your Cart</h2>
+        <span onclick="toggleCart()">✕</span>
+    </div>
+    <div id="cartItems"></div>
+    <div class="drawer-footer">
+        <h3>Total: $<span id="totalPrice">0</span></h3>
+    </div>
+</div>
+
+<!-- WISHLIST -->
+<div class="drawer" id="wishlistDrawer">
+    <div class="drawer-header">
+        <h2>Wishlist</h2>
+        <span onclick="toggleWishlist()">✕</span>
+    </div>
+    <div id="wishlistItems"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
